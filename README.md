@@ -1,4 +1,4 @@
-# CommandLab — 마인크래프트 JE 명령어 검색기
+# command-je — 마인크래프트 JE 명령어 검색기
 
 Minecraft Java Edition **26.4 ~ 1.21.5** (11개 버전)의 명령어 문법, 커맨드 블록·서버 콘솔 실행 환경, 공식 Brigadier 문법 트리(`misode/mcmeta`), 게임룰(`snake_case` ↔ `camelCase`) 비교, 버전별 변경점을 한곳에서 검색할 수 있는 정적 웹 앱입니다.
 
